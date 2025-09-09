@@ -166,7 +166,7 @@ export default function MortgageCalculator({ onCalculate, initialData }: Mortgag
         <input
           type="text"
           value={formData.zipCode}
-          onChange={(e) => handleInputChange('zipCode', e.target.value)}
+          onChange={(e) => handleInputChange('zipCode', Number(e.target.value))}
           className="input-field"
           placeholder="12345"
         />
